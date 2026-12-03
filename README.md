@@ -21,6 +21,6 @@
 ## 在 Windows 上安装
 
 1. 下载并解压 ZIP。
-2. 在文件资源管理器打开 `%USERPROFILE%\.codex\pets`，新建 `miku-q` 文件夹。若你设置了 `CODEX_HOME`，就在它的 `pets` 目录下创建。 [官方文件结构](https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md#standard-workflow)
+2. 在文件资源管理器打开 `%USERPROFILE%\.codex\pets`，新建 `miku-q` 文件夹。若你设置了 `CODEX_HOME`，就在它的 `pets` 目录下创建。 [官方文件结构](https://github.com/openai/skills/blob/main/skills/.curated/hatch-pet/SKILL.md)
 3. 把 `pet.json` 和 `spritesheet.webp` 复制进 `miku-q`，保持文件名原样。
 4. 打开客户端的 **设置 → 宠物**，点击 **刷新**，选择 **Q版初音未来**。在聊天框输入 `/pet`，她就会出现在桌面上。 [官方宠物指南](https://learn.chatgpt.com/docs/pets?surface=app)
